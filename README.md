@@ -1,67 +1,53 @@
-# ðŸŽ® Anton Retro â€” 3DS Finalizing Package
+# Anton Retro: 3DS Finalizing Package
 
-> **Companion package for the YouTube tutorial:**
-> ðŸ“º [How to Homebrew Your Nintendo 3DS â€” Anton Retro](https://www.youtube.com/@AntonRetro)
+**Updated December 2026 with the latest homebrew apps.**
 
-This is the **finalize step** package used after Boot9strap + Luma3DS is installed. It automates the post-CFW setup â€” installing essential apps and running the GodMode9 finalize script.
+> Companion package for the YouTube tutorial: [How to Homebrew Your Nintendo 3DS](https://www.youtube.com/@AntonRetro)
 
-Based on the official [3ds.hacks.guide finalize.zip](https://3ds.hacks.guide), tweaked by Anton Retro with the latest Luma3DS files and additional apps pre-loaded.
+The apps you install after setting up custom firmware, in one download. Already included in [New-3DS-11.17](https://github.com/antonretro/New-3DS-11.17) and [Old-3DS-11.17](https://github.com/antonretro/Old-3DS-11.17); use this on its own if you already have Luma3DS.
 
----
+## Download
 
-## ðŸ“¦ What's Included
+Get `finalize.zip` from **[Releases](../../releases/latest)**.
 
-### Apps (installed as `.cia` via FBI)
-| File | Description |
-|------|-------------|
-| ðŸ›’ `3hs.cia` | hShop â€” the homebrew app store |
-| ðŸŽ¨ `anemone3DS.cia` | Theme manager |
-| ðŸ’¾ `Checkpoint.cia` | Save file backup/restore |
-| ðŸ“ `FBI.cia` | File manager + `.cia` installer |
-| ðŸ“¡ `ftpd.cia` | Wireless FTP file transfer |
-| ðŸ  `Homebrew_Launcher.cia` | Access homebrew from home menu |
-| ðŸ”„ `Universal-Updater.cia` | Keep homebrew apps updated |
+## What's inside (`finalize/` folder)
 
-### GodMode9 Script
-| File | Description |
-|------|-------------|
-| `GM9Megascript.gm9` | All-in-one GodMode9 script that automates finalization |
+| App | Version | What it does |
+|-----|---------|--------------|
+| Universal-Updater | 3.4.1 | Keeps your homebrew apps up to date |
+| Homebrew Launcher | 1.3 | Opens `.3dsx` homebrew from the HOME Menu |
+| FBI | 2.6.1 | Installs `.cia` files, manages titles |
+| Checkpoint | 5.3.0 | Backs up and restores game saves |
+| Anemone3DS | 3.0.1 | Custom theme manager |
+| ftpd | 3.2.1 | Wireless file transfer from your PC |
 
----
+| Script | What it does |
+|--------|--------------|
+| `GM9Megascript.gm9` | All-in-one GodMode9 script (latest version, bundled with GodMode9 v2.2.3) |
 
-## ðŸš€ How to Use
+hShop (`3hs.cia`) has been removed. Use **Universal-Updater** to find and install homebrew apps.
 
-1. **Download** `finalize.zip` from this repo
-2. **Extract** and copy files to your 3DS SD card root
-3. Boot into **GodMode9** (hold START while powering on)
-4. Open the **Action Menu** `[HOME]`
-5. Select **"More..."** â†’ **"Scripts..."** â†’ `GM9Megascript`
-6. Choose **"Finalize"**
-7. Follow on-screen prompts â€” done! ðŸŽ‰
+## How to use
 
----
+1. Download `finalize.zip` and extract it.
+2. Copy the `finalize` folder to the root of your 3DS SD card.
+3. Boot into **GodMode9** (hold **START** while powering on).
+4. Press **HOME**, choose **More...**, then **Scripts...**, then `GM9Megascript`.
+5. Follow the on-screen prompts. Done!
 
-## ðŸ”— Related Packages
+## Related packages
 
-| Repo | Description |
-|------|-------------|
-| [New-3DS-11.17](https://github.com/antonretro/New-3DS-11.17) | Full CFW package for New 3DS (11.17) |
-| [Old-3DS-11.17](https://github.com/antonretro/Old-3DS-11.17) | Full CFW package for Old 3DS (11.17) |
-| [3DS-11.16](https://github.com/antonretro/3DS-11.16) | Full CFW package for 3DS (11.16) |
-| [Anton-Retro-R4-SDHC-2024](https://github.com/antonretro/Anton-Retro-R4-SDHC-2024) | R4 DS card setup |
+| Repo | What it is |
+|------|------------|
+| [New-3DS-11.17](https://github.com/antonretro/New-3DS-11.17) | Full CFW pack for New 3DS (11.17) |
+| [Old-3DS-11.17](https://github.com/antonretro/Old-3DS-11.17) | Full CFW pack for Old 3DS (11.17) |
+| [Anton-Retro-R4-SDHC-2024](https://github.com/antonretro/Anton-Retro-R4-SDHC-2024) | R4 card setup for DS games |
 
----
+## Credits
 
-## ðŸ‘¤ Credits
+- **Anton Retro**: pack and video tutorial. [YouTube](https://www.youtube.com/@AntonRetro) | [antonretro.com](https://antonretro.com)
+- **FBI**: Steveice10 · **Checkpoint**: FlagBrew · **Universal-Updater**: Universal-Team · **ftpd**: mtheall · **Anemone3DS**: astronautlevel2 · **GodMode9**: d0k3 · **GM9Megascript**: annson24
 
-- **Anton Retro** â€” Tutorial curation â†’ [YouTube](https://www.youtube.com/@AntonRetro) | [antonretro.com](https://antonretro.com)
-- **3ds.hacks.guide** â€” Original finalize package
-- **Luma3DS** â€” [LumaTeam](https://github.com/LumaTeam/Luma3DS) (v13.0+)
-- **GodMode9** â€” [d0k3](https://github.com/d0k3/GodMode9)
-- **All app developers** â€” For the incredible homebrew community tools
+## Disclaimer
 
----
-
-## ðŸ“œ Disclaimer
-
-Personal and educational use only. All files comply with fair use. No copyrighted game content is included or distributed.
+For **personal and educational use only**. Piracy is not supported.
